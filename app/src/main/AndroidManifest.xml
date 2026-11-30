@@ -10,7 +10,7 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.CleanEnergies">
+        android:theme="@style/Base.Theme.CleanEnergies">
         <activity
             android:name=".CleanLogin"
             android:exported="true"
@@ -22,9 +22,12 @@
             </intent-filter>
         </activity>
         <activity
+            android:theme="@style/Base.Theme.CleanEnergies.ActionBar"
             android:name=".CleanLanding"
             android:exported="false"
-            android:windowSoftInputMode="adjustResize" />
+            android:parentActivityName=".CleanLogin"
+            android:windowSoftInputMode="adjustResize"
+            />
     </application>
 
 </manifest>

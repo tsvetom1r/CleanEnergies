@@ -4,5 +4,9 @@
     <color name="white">#FFFFFFFF</color>
 
     <color name="morado">#631C99</color>
-    <color name="azul">#2E7294</color>
+    <color name="azul">#03588C</color>
+    <color name="azulclaro">#8BBBD9</color>
+    <color name="marron">#262401</color>
+    <color name="marronclaro">#736002</color>
+    <color name="kaki">#BF7E04</color>
 </resources>
